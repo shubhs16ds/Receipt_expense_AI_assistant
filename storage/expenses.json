@@ -1,0 +1,41 @@
+[
+  {
+    "merchant": "GRAND PLAZA HOTEL",
+    "expense_date": "2025-03-18",
+    "amount": 780.75,
+    "currency": "USD",
+    "category": "Accommodation",
+    "payment_method": "AMEX",
+    "tax": 86.75,
+    "description": "3 x ROOM - KING SUITE, ROOM SERVICE, 2 x PARKING (DAILY), MINI BAR",
+    "source": "receipt",
+    "id": "e81be0acb94c4dd2a33dab0eb36a3758",
+    "created_at": "2026-12-12T14:27:20.552008+00:00"
+  },
+  {
+    "merchant": null,
+    "expense_date": "2025-07-30",
+    "amount": 937.0,
+    "currency": "USD",
+    "category": null,
+    "payment_method": null,
+    "tax": 57.0,
+    "description": "Invoice No. 12345",
+    "source": "receipt",
+    "id": "b158a4be526941dd9a570b550ac2900f",
+    "created_at": "2026-12-12T14:27:51.279610+00:00"
+  },
+  {
+    "merchant": "रायगड रेस्टोरेंट ऑन्ड गेस्ट हाउस",
+    "expense_date": "2026-11-23",
+    "amount": 5815.0,
+    "currency": "INR",
+    "category": null,
+    "payment_method": null,
+    "tax": null,
+    "description": "Room No 111",
+    "source": "receipt",
+    "id": "18d64bc2f0b1426daafeadbd2909119b",
+    "created_at": "2026-12-13T05:20:45.390259+00:00"
+  }
+]

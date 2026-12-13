@@ -1,0 +1,47 @@
+[
+  {
+    "request_id": "4c5aeb91-e72a-4025-8465-e51cd5e0378c",
+    "operation": "image_extraction",
+    "model": "qwen/qwen3.8-27b",
+    "input_tokens": 1025,
+    "output_tokens": 140,
+    "total_tokens": 1165,
+    "actual_api_cost_usd": 0.0
+  },
+  {
+    "request_id": "c9466b46-88b5-4dbf-a376-a7cb60644d8a",
+    "operation": "image_extraction",
+    "model": "qwen/qwen3.8-27b",
+    "input_tokens": 2049,
+    "output_tokens": 114,
+    "total_tokens": 2163,
+    "actual_api_cost_usd": 0.0
+  },
+  {
+    "request_id": "9e43f623-6531-4a42-bda5-7d51f3c2aa37",
+    "operation": "image_extraction",
+    "model": "qwen/qwen3.8-27b",
+    "input_tokens": 1025,
+    "output_tokens": 140,
+    "total_tokens": 1165,
+    "actual_api_cost_usd": 0.0
+  },
+  {
+    "request_id": "0d8a0a46-8f98-4f94-8f8e-d3aa32558916",
+    "operation": "image_extraction",
+    "model": "qwen/qwen3.8-27b",
+    "input_tokens": 2049,
+    "output_tokens": 131,
+    "total_tokens": 2180,
+    "actual_api_cost_usd": 0.0
+  },
+  {
+    "request_id": "4a969e57-5548-4da4-b680-ab3d6ccb1be5",
+    "operation": "image_extraction",
+    "model": "qwen/qwen3.8-27b",
+    "input_tokens": 1025,
+    "output_tokens": 140,
+    "total_tokens": 1165,
+    "actual_api_cost_usd": 0.0
+  }
+]
